@@ -1,0 +1,60 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Jhon Niel Santiago</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <div class="shape shape-1"></div>
+    <div class="shape shape-2"></div>
+    
+    <header>
+        <div class="logo">Jhon Niel.</div>
+        <nav>
+            <a href="{% url 'home' %}">Home</a>
+            <a href="{% url 'projects' %}" class="active">Projects</a> <a href="{% url 'achievements' %}">Achievements</a>
+        </nav>
+    </header>
+
+    <main class="container page-content">
+        <h1 class="page-title">Featured <span class="highlight">Projects</span></h1>
+        
+        <div class="project-grid">
+            <div class="glass-card project-card">
+                <div class="card-content">
+                    <h2>STI Student Portal 2.0</h2>
+                    <span class="tag">Django</span> <span class="tag">Python</span>
+                    <p>A modernized student portal system designed for STI College. Features real-time grade tracking, enrollment automation, and a QR code attendance system.</p>
+                    <a href="#" class="btn btn-secondary">View Repository</a>
+                </div>
+            </div>
+
+            <div class="glass-card project-card">
+                <div class="card-content">
+                    <h2>Barangay Management System</h2>
+                    <span class="tag">Web Dev</span> <span class="tag">Database</span>
+                    <p>A comprehensive system for local barangays to manage resident records, issue clearances digitally, and blotter report analytics.</p>
+                    <a href="#" class="btn btn-secondary">View Repository</a>
+                </div>
+            </div>
+
+            <div class="glass-card project-card">
+                <div class="card-content">
+                    <h2>AI Chatbot for E-Commerce</h2>
+                    <span class="tag">AI Integration</span> <span class="tag">API</span>
+                    <p>An intelligent customer service bot capable of answering inquiries and processing orders automatically using Natural Language Processing.</p>
+                    <a href="#" class="btn btn-secondary">View Repository</a>
+                </div>
+            </div>
+        </div>
+        
+        <div style="text-align: center; margin-top: 30px;">
+            <a href="{% url 'home' %}" class="btn-text">&larr; Back to Home</a>
+        </div>
+    </main>
+</body>
+</html>

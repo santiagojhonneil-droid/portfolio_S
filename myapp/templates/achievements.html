@@ -1,0 +1,60 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Achievements | Jhon Niel Santiago</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <div class="shape shape-3"></div>
+    
+    <header>
+        <div class="logo">Jhon Niel.</div>
+        <nav>
+            <a href="{% url 'home' %}">Home</a>
+            <a href="{% url 'projects' %}">Projects</a>
+            <a href="{% url 'achievements' %}" class="active">Achievements</a>
+        </nav>
+    </header>
+
+    <main class="container page-content">
+        <h1 class="page-title">My <span class="highlight">Journey</span></h1>
+
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="glass-card timeline-content">
+                    <span class="date">2024</span>
+                    <h3>Best Capstone Project Award</h3>
+                    <p>Awarded at STI College for developing the most innovative system during the Annual Tech Expo.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="glass-card timeline-content">
+                    <span class="date">2023</span>
+                    <h3>Dean's Lister</h3>
+                    <p>Consistently maintained a GWA of 1.25, demonstrating academic excellence in Information Technology.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="glass-card timeline-content">
+                    <span class="date">2023</span>
+                    <h3>Hackathon Runner-Up</h3>
+                    <p>Competed against 50 teams in the Regional "Code for the Future" Hackathon.</p>
+                </div>
+            </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 30px;">
+            <a href="{% url 'home' %}" class="btn-text">&larr; Back to Home</a>
+        </div>
+    </main>
+</body>
+</html>

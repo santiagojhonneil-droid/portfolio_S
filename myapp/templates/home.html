@@ -1,0 +1,54 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jhon Niel Santiago | Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+
+    <div class="shape shape-1"></div>
+    <div class="shape shape-2"></div>
+    <div class="shape shape-3"></div>
+
+    <header>
+        <div class="logo">Jhon Niel.</div>
+        <nav>
+            <a href="{% url 'home' %}">Home</a>
+            <a href="{% url 'projects' %}">Projects</a>
+            <a href="{% url 'achievements' %}">Achievements</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <div class="glass-card">
+            <div class="profile-section">
+                <div class="image-container">
+                    <img src="{% static 'images/niel.jpg' %}" alt="Jhon Niel Santiago">
+                </div>
+                <div class="text-content">
+                    <h3>Hello, I'm</h3>
+                    <h1>Jhon Niel Santiago</h1>
+                    <p class="school">Student at <span class="highlight">STI College</span></p>
+                    <p class="description">
+                        Aspiring Developer & Designer. Creating unique digital experiences with passion and code.
+                    </p>
+                    
+                    <div class="button-group">
+                        <a href="{% url 'projects' %}" class="btn btn-primary">Featured Projects</a>
+                        <a href="{% url 'achievements' %}" class="btn btn-secondary">Achievements</a>
+                    </div>
+                    
+                    <div class="extra-action">
+                        <a href="{% url 'profile' %}" class="btn-text">View Full Profile &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+</body>
+</html>
